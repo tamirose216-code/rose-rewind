@@ -2041,3 +2041,8 @@ body.music-arcade-lock { overflow: hidden !important; }
 .credit-toggle input:checked + .credit-toggle-track::after { transform: translateX(14px); background: #04142e; }
 .credit-toggle input:focus-visible + .credit-toggle-track { outline: 2px solid #ff8bd4; outline-offset: 2px; }
 .credit-note { font-size: 11px; color: var(--dim); line-height: 1.4; }
+
+/* ---------- Public coming-soon placeholders ---------- */
+.coming-soon-label { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px; border: 1px solid #62ecff; background: #04142e; color: #62ecff; font-size: 10px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+.coming-soon-invite { cursor: default; }
+.coming-soon-invite:hover { transform: none; }
